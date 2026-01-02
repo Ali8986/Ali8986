@@ -1,16 +1,19 @@
-## Hi there 👋
+## 👋 Hi, I'm Ali Osama
 
-<!--
-**Ali8986/Ali8986** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Frontend Web Developer  
+I build clean, responsive, and scalable web interfaces.
 
-Here are some ideas to get you started:
+### 🛠 Tech Stack
+- React.js, JavaScript (ES6+)
+- Tailwind CSS, MUI
+- REST APIs
+- Git & GitHub
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🚀 What I’m working on
+- Improving React performance
+- Building reusable UI components
+- Writing cleaner, maintainable code
+
+### 📫 Contact
+- LinkedIn: (add later)
+- Email: aliusama.vectorcoder@gmail.com
